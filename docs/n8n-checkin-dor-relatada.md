@@ -40,7 +40,7 @@ Sem região marcada, o trecho entre parênteses some.
 ### 3. Aviso no #notificações-cliente-fisio (nó Montar Aviso Fora de Sala)
 Diz à fisio que a mensagem foi (ou, em simulação, iria) para o cliente **em nome dela**.
 
-Envio ao cliente continua em simulação (`ENVIAR_CLIENTE = false`).
+Envio ao cliente **ligado em 12/12/2026** (`ENVIAR_CLIENTE = true`).
 
 ### 4. Fisio no mesmo chat do treinador (Chatwoot)
 - Agente **Dani Primon** (danis210primon@gmail.com, id 29) criada no Chatwoot e incluída na caixa Treinadores
