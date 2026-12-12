@@ -52,3 +52,9 @@ Envio ao cliente **ligado em 12/12/2026** (`ENVIAR_CLIENTE = true`).
   3. a mensagem ao cliente.
 - **Resultado do Envio** junta as respostas e devolve a da mensagem (campo `id`) e `participante_ok`.
 - Aviso no Slack diz se a fisio entrou como participante.
+
+### 5. Comunicado à equipe (12/12/2026)
+- Enviado no #notificações-cliente-fisio e por DM aos treinadores do inbox Treinadores com Slack (André, Maurício, Ari,
+  Kaique, Renato, Arthur, Ricardo, Fernando Lima, Dani Venturini).
+- **Regra:** personais (Felipe Silva, Ivan Maldonado, Lívia Mariano) não recebem comunicados nem DMs de treinador.
+  No fluxo isso já vale pela constante `PERSONAIS` do nó Montar Caso (cliente de personal não gera DM). Ver CLAUDE.md.
