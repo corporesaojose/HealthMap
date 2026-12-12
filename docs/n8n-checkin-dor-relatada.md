@@ -41,3 +41,14 @@ Sem região marcada, o trecho entre parênteses some.
 Diz à fisio que a mensagem foi (ou, em simulação, iria) para o cliente **em nome dela**.
 
 Envio ao cliente continua em simulação (`ENVIAR_CLIENTE = false`).
+
+### 4. Fisio no mesmo chat do treinador (Chatwoot)
+- Agente **Dani Primon** (danis210primon@gmail.com, id 29) criada no Chatwoot e incluída na caixa Treinadores
+  (inbox 2), pelo workflow manual `FQb3xSXlMyi29wIZ`. Victória Schirmer (id 25) já estava na caixa.
+- Com o envio ligado, a conversa continua com o treinador da carteira e o nó **Mandar Mensagem ao Cliente**
+  faz três chamadas, uma por vez (nó **Chamadas ao Chatwoot** monta os itens):
+  1. `POST /conversations/{id}/participants` com a fisio: ela recebe as respostas do cliente;
+  2. nota interna marcando a fisio (`[@Nome](mention://user/ID/Nome)`);
+  3. a mensagem ao cliente.
+- **Resultado do Envio** junta as respostas e devolve a da mensagem (campo `id`) e `participante_ok`.
+- Aviso no Slack diz se a fisio entrou como participante.
